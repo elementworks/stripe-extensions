@@ -1,10 +1,10 @@
-# Stripe Extensions plugin for Craft CMS 3.x
+# Stripe Extensions plugin for Craft CMS 5.x
 
 Provides additional functionality to Enupal Stripe Payments plugin
 
 ## Requirements
 
-This plugin requires Craft CMS 3.0.0-beta.23 or later.
+This plugin requires Craft CMS 5.0.0 or later.
 
 ## Installation
 
