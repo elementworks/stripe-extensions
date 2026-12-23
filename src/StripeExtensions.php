@@ -214,7 +214,11 @@ class StripeExtensions extends Plugin
     protected function settingsHtml(): string
     {
         $fields = Craft::$app->getFields();
-        $userFields = $fields->getFieldsByElementType(User::class);
+        $userFieldLayouts = $fields->getLayoutsByType(User::class);
+        $userFields = [];
+        foreach ($userFieldLayouts as $userFieldLayout) {
+            $userFields = array_merge($userFields, $userFieldLayout->getElementsByType('craft\fields\Lightswitch'));
+        }
         $userFieldOptions = [
             'label' => 'Choose…',
             'value' => ''
