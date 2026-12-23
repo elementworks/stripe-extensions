@@ -1,6 +1,6 @@
 <?php
 /**
- * Stripe Extensions plugin for Craft CMS 3.x
+ * Stripe Extensions plugin for Craft CMS 4.x
  *
  * Provides additional functionality to Enupal Stripe Payments plugin
  *
@@ -39,21 +39,21 @@ class Settings extends Model
      *
      * @var string
      */
-    public $userLightswitchField;
+    public string $userLightswitchField;
 
     /**
      * Enable a user lightswitch field (specified above) when their subscription ends. This is triggered by the webhook from Stripe when the `customer.subscription.deleted` event occurs.
      *
      * @var bool
      */
-    public $enableUserFieldOnSubscriptionEnd;
+    public bool $enableUserFieldOnSubscriptionEnd;
 
     /**
      * Send a user an email when their subscription ends.
      *
      * @var bool
      */
-    public $sendEmailOnSubscriptionEnd;
+    public bool $sendEmailOnSubscriptionEnd;
 
     // Public Methods
     // =========================================================================

@@ -2,7 +2,7 @@
     "name": "elementworks/stripe-extensions",
     "description": "Provides additional functionality to Enupal Stripe Payments plugin",
     "type": "craft-plugin",
-    "version": "1.2.7",
+    "version": "2.0.0",
     "keywords": [
         "craft",
         "cms",
@@ -22,8 +22,8 @@
         }
     ],
     "require": {
-        "craftcms/cms": "^3.0.0",
-        "enupal/stripe": "^4.0.0"
+        "craftcms/cms": "^4.0.0",
+        "enupal/stripe": "^5.0.0"
     },
     "autoload": {
         "psr-4": {

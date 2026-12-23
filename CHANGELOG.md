@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 2.0.0 - 2026-12-23
+### Changed
+- Change Craft CMS dependency to ^4.0.0
+- Change Enupal Stripe plugin dependency to ^5.0.0
+
 ## 1.2.7 - 2023-11-20
 ### Changed
 - Rename email file
