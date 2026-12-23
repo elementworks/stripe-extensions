@@ -228,7 +228,7 @@ class StripeExtensions extends Plugin
             'value' => ''
         ];
         foreach ($userFields as $field) {
-            if (get_class($field) === 'craft\fields\Lightswitch') {
+            if (get_class($field->getField()) === 'craft\fields\Lightswitch') {
                 $userFieldOptions[] = [
                     'label' => $field->name,
                     'value' => $field->handle
