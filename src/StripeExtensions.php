@@ -219,7 +219,7 @@ class StripeExtensions extends Plugin
         Craft::info(print_r($userFieldLayouts, true), __METHOD__);
         $userFields = [];
         foreach ($userFieldLayouts as $userFieldLayout) {
-            $userFields = array_merge($userFields, $userFieldLayout->getElementsByType('craft\fields\Lightswitch'));
+            $userFields = array_merge($userFields, $userFieldLayout->getElementsByType('craft\\fieldlayoutelements\\CustomField'));
         }
         Craft::info('$userFields', __METHOD__);
         Craft::info(print_r($userFields, true), __METHOD__);
